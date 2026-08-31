@@ -1,0 +1,67 @@
+/* index.css */
+.users-container {
+  background-color: #2c2f33;
+  color: white;
+  padding: 20px;
+  max-width: 600px;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.users-container h1 {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.users-container form {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex-grow: 1;
+  padding: 10px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button[type="submit"] {
+  background-color: #4caf50; /* Green */
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background-color: #45a049; /* Darker green */
+}
+
+.user-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid #40444b;
+}
+
+.user-item:last-child {
+  border-bottom: 1px solid #40444b;
+}
+
+.user-item button {
+  background-color: #ff4136; /* Red */
+  color: white;
+  padding: 5px 10px;
+}
+
+.user-item button:hover {
+  background-color: #e82c20; /* Darker red */
+}
